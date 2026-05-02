@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="utility.css" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Spotify clone</title>
+</head>
+
+<body>
+  <div class="container flex bg-black">
+    <div class="left rounded m-1">
+      <div class="home bg-grey rounded m-1 p-1">
+        <ul>
+          <li>
+            <img class="invert" id="new" src="logo.svg" alt="logo" />
+            <p>Spotify</p>
+          </li>
+        </ul>
+        <ul>
+          <li><img class="invert" src="home.svg " alt="home" />Home</li>
+          <li><img class="invert" src="search.svg " alt="Search" />Search</li>
+        </ul>
+      </div>
+
+      <div class="library bg-grey rounded m-1 p-1 heading">
+        <i id="icon" class="fa-solid fa-book"></i>Your Library
+      </div>
+      <div class="footer">
+        <div>
+          <a href="https://www.spotify.com/in-en/legal/privacy-policy/" data-encore-id="textLink" id="">
+            <span data-encore-id="type">Privacy Policy</span>
+          </a>
+        </div>
+
+        <div>
+          <a href="https://www.spotify.com/in-en/accessibility/" data-encore-id="textLink" id="">
+            <span data-encore-id="type">Accessibility</span>
+          </a>
+        </div>
+        <a draggable="false" href="https://www.spotify.com/legal/cookies-policy/" target="_blank" rel="noopener">
+          <span data-encore-id="text">Cookies</span>
+        </a>
+      </div>
+    </div>
+    <div class="right rounded m-1 bg-grey">
+      <div class="header">
+        <div class="nav">
+          <i id="arrow" class="fa-solid fa-arrow-left"></i>
+          <i class="fa-solid fa-arrow-right"></i>
+        </div>
+        <div class="button">
+          <button>Sign Up</button>
+          <button>Login</button>
+        </div>
+      </div>
+      <div class="spotify-play">
+        <h2>Spotify playlist</h2>
+        <div class="cardContainer">
+          <div class="card">
+            <img src="https://i.scdn.co/image/ab67706f0000000283d43c97adea499001dfdfad" alt="" />
+            <h3>Happy Hits</h3>
+            <p>Hits to music and gain power!</p>
+          </div>
+
+          <div class="card">
+            <img src="https://i.scdn.co/image/ab67706f000000023557ae3c5d9608972f0e3ce2" alt="" />
+            <h3>Happy Hindi songs</h3>
+            <p>Now, listen hindi songs for indian</p>
+          </div>
+
+          <div class="card">
+            <img src="https://i.scdn.co/image/ab67706f0000000237c2235064957b82749b90cc" alt="" />
+            <h3>New tamil albumn</h3>
+            <p>Added tamil album tap here!</p>
+          </div>
+ 
+            <div class="card">
+            <img src="https://i.scdn.co/image/ab67706f0000000212de63da371d63aba8c212aa" alt="" />
+            <h3>i-pop songs</h3>
+            <p>are you listen pop songs?</p>
+          </div>
+
+            <div class="card">
+            <img src="https://i.scdn.co/image/ab67706f00000002a78490b6b6a188a2c1f758cd" alt="" />
+            <h3>Tamil songs</h3>
+            <p>Go for tamil songs for sings</p>
+          </div>
+
+            <div class="card">
+            <img src="https://i.scdn.co/image/ab67706f00000002d236e02ffdcb5cf6634588f4" alt="" />
+            <h3>Punjabi songs</h3>
+            <p>New music by prem dhillon let's started!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
